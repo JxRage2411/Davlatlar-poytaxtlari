@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Globe outer circle -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,24a30,30 0,1 0,0 60a30,30 0,1 0,0 -60z"
+        android:strokeWidth="3.5"
+        android:strokeColor="#FFFFFF" />
+    <!-- Vertical center meridian -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,24L54,84"
+        android:strokeWidth="2.5"
+        android:strokeColor="#FFFFFF" />
+    <!-- Left meridian -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,24C41,34 41,74 54,84"
+        android:strokeWidth="2.5"
+        android:strokeColor="#FFFFFF" />
+    <!-- Right meridian -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,24C67,34 67,74 54,84"
+        android:strokeWidth="2.5"
+        android:strokeColor="#FFFFFF" />
+    <!-- Equator -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M24,54L84,54"
+        android:strokeWidth="2.5"
+        android:strokeColor="#FFFFFF" />
+    <!-- Upper parallel -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M28,40L80,40"
+        android:strokeWidth="2.2"
+        android:strokeColor="#FFFFFF" />
+    <!-- Lower parallel -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M28,68L80,68"
+        android:strokeWidth="2.2"
+        android:strokeColor="#FFFFFF" />
+</vector>
